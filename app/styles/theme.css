@@ -1,15 +1,15 @@
 /* Typography */
 html {
-  --font-display: 900 var(--font-size-fluid-3) var(--font-transitional);
-  --font-heading: 600 var(--font-size-fluid-2) var(--font-transitional);
-  --font-subheading: 400 var(--font-size-fluid-1) var(--font-system-ui);
-  --font-body: var(--font-size-fluid-0) var(--font-system-ui);
-  --font-caption: var(--font-size-fluid-0) var(--font-system-ui);
+  --font-display: 900 var(--font-size-fluid-3) 'Inter', var(--font-system-ui);
+  --font-heading: 700 var(--font-size-fluid-2) 'Inter', var(--font-system-ui);
+  --font-subheading: 600 var(--font-size-fluid-1) 'Inter', var(--font-system-ui);
+  --font-body: var(--font-size-fluid-0) 'Inter', var(--font-system-ui);
+  --font-caption: var(--font-size-fluid-0) 'Inter', var(--font-system-ui);
   --font-code: var(--font-size-fluid-0) var(--font-monospace-code);
 }
 
 html {
-  /* Neutral colors */
+  /* Neutral colors - Deep dark background */
   --color-neutral-1: var(--slate-1);
   --color-neutral-2: var(--slate-2);
   --color-neutral-3: var(--slate-3);
@@ -24,20 +24,20 @@ html {
   --color-neutral-12: var(--slate-12);
   --color-neutral-contrast: var(--slate-contrast);
 
-  /* Accent colors */
-  --color-accent-1: var(--blue-1);
-  --color-accent-2: var(--blue-2);
-  --color-accent-3: var(--blue-3);
-  --color-accent-4: var(--blue-4);
-  --color-accent-5: var(--blue-5);
-  --color-accent-6: var(--blue-6);
-  --color-accent-7: var(--blue-7);
-  --color-accent-8: var(--blue-8);
-  --color-accent-9: var(--blue-9);
-  --color-accent-10: var(--blue-10);
-  --color-accent-11: var(--blue-11);
-  --color-accent-12: var(--blue-12);
-  --color-accent-contrast: var(--blue-contrast);
+  /* Accent colors - Vibrant electric blue */
+  --color-accent-1: var(--cyan-1);
+  --color-accent-2: var(--cyan-2);
+  --color-accent-3: var(--cyan-3);
+  --color-accent-4: var(--cyan-4);
+  --color-accent-5: var(--cyan-5);
+  --color-accent-6: var(--cyan-6);
+  --color-accent-7: var(--cyan-7);
+  --color-accent-8: var(--cyan-8);
+  --color-accent-9: var(--cyan-9);
+  --color-accent-10: var(--cyan-10);
+  --color-accent-11: var(--cyan-11);
+  --color-accent-12: var(--cyan-12);
+  --color-accent-contrast: var(--cyan-contrast);
 
   /* Error colors */
   --color-error-1: var(--red-1);
@@ -68,4 +68,19 @@ html {
   --color-success-11: var(--green-11);
   --color-success-12: var(--green-12);
   --color-success-contrast: var(--green-contrast);
+
+  /* Secondary accent - Rich gold */
+  --color-secondary-1: var(--amber-1);
+  --color-secondary-2: var(--amber-2);
+  --color-secondary-3: var(--amber-3);
+  --color-secondary-4: var(--amber-4);
+  --color-secondary-5: var(--amber-5);
+  --color-secondary-6: var(--amber-6);
+  --color-secondary-7: var(--amber-7);
+  --color-secondary-8: var(--amber-8);
+  --color-secondary-9: var(--amber-9);
+  --color-secondary-10: var(--amber-10);
+  --color-secondary-11: var(--amber-11);
+  --color-secondary-12: var(--amber-12);
+  --color-secondary-contrast: var(--amber-contrast);
 }

@@ -1,7 +1,11 @@
 html {
   font: var(--font-body);
-  color: var(--color-neutral-11);
+  color: var(--color-neutral-12);
   background-color: var(--color-neutral-1);
+}
+
+body {
+  line-height: 1.6;
 }
 
 .sr-only {
